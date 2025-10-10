@@ -14,6 +14,13 @@ Its primary purpose is to:
 *   **Promote Sustainability:** Contribute to environmental sustainability by encouraging and simplifying selective waste collection practices.
 *   **Educational Application:** Serve as a practical demonstration of client-server architecture, requirements engineering, and Java development principles.
 
+## Demo
+
+
+https://github.com/user-attachments/assets/30e1faad-f438-4434-a11c-73157e72c1b0
+
+
+
 ## Challenges & Solutions
 
 Developing EcoColeta presented several key challenges, particularly in establishing reliable client-server communication and ensuring data integrity without persistent storage.
